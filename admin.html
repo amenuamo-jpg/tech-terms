@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="om">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; media-src 'self'; upgrade-insecure-requests">
+  <meta name="theme-color" content="#0F766E">
+  <title>TechTerms Admin Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <section id="authGate" class="auth-gate" aria-labelledby="authTitle">
+    <div class="auth-card">
+      <a class="brand auth-brand" href="index.html"><span class="brand-mark">T</span><span>TechTerms</span></a>
+      <div class="auth-language">
+        <button type="button" data-auth-lang="om">Afaan Oromoo</button>
+        <button type="button" data-auth-lang="am">አማርኛ</button>
+        <button type="button" data-auth-lang="en">English</button>
+      </div>
+      <h1 id="authTitle" data-auth-i18n="signInTitle">Sign in to TechTerms</h1>
+      <div id="authTabs" class="auth-tabs" role="tablist">
+        <button id="authSignInTab" class="active" type="button" role="tab" aria-selected="true" data-auth-i18n="signInTab">Sign In</button>
+        <button id="authSignUpTab" type="button" role="tab" aria-selected="false" data-auth-i18n="signUpTab">Create Account</button>
+      </div>
+      <form id="authForm" class="auth-form" novalidate>
+        <label for="authEmail" data-auth-i18n="emailLabel">Email</label>
+        <input id="authEmail" type="email" autocomplete="email" maxlength="254" required data-auth-placeholder="emailLabel">
+        <label for="authPassword" data-auth-i18n="passwordLabel">Password</label>
+        <div class="password-field">
+          <input id="authPassword" type="password" autocomplete="current-password" minlength="8" maxlength="128" required>
+          <button id="authPasswordToggle" type="button" data-auth-i18n="showPassword">Show</button>
+        </div>
+        <div id="confirmPasswordGroup" class="confirm-password" hidden>
+          <label for="authConfirmPassword" data-auth-i18n="confirmLabel">Confirm password</label>
+          <input id="authConfirmPassword" type="password" autocomplete="new-password" minlength="8" maxlength="128">
+        </div>
+        <button id="forgotPassword" class="text-button" type="button" data-auth-i18n="forgot">Forgot password?</button>
+        <button id="authSubmit" class="auth-submit" type="submit" data-auth-i18n="signInAction">Sign In</button>
+      </form>
+      <form id="resetForm" class="auth-form" hidden novalidate>
+        <label for="resetEmail" data-auth-i18n="emailLabel">Email</label>
+        <input id="resetEmail" type="email" autocomplete="email" maxlength="254" required>
+        <button type="submit" class="auth-submit" data-auth-i18n="resetAction">Send reset email</button>
+        <button id="backToSignIn" class="text-button" type="button" data-auth-i18n="back">← Back to sign in</button>
+      </form>
+      <div id="authMessage" class="auth-message" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <div id="appShell" hidden>
+    <header class="admin-header">
+      <a class="brand" href="index.html"><span class="brand-mark">T</span><span>TechTerms</span></a>
+      <strong>Admin Dashboard</strong>
+      <div class="profile-switcher">
+        <button id="profileButton" class="profile-button" type="button"><span id="profileEmail">Account</span><span>⌄</span></button>
+        <div id="profileMenu" class="profile-menu" hidden>
+          <a id="adminDashboardButton" href="admin.html">Admin Dashboard</a>
+          <button id="logoutButton" type="button">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="adminShell" class="admin-layout" hidden>
+      <aside class="admin-sidebar" aria-label="Admin sections">
+        <button class="admin-tab active" type="button" data-admin-tab="overview">Overview</button>
+        <button class="admin-tab" type="button" data-admin-tab="dictionary">Dictionary</button>
+        <button class="admin-tab" type="button" data-admin-tab="users">Users</button>
+        <button class="admin-tab" type="button" data-admin-tab="moderation">Moderation</button>
+      </aside>
+
+      <div class="admin-content">
+        <section id="overviewPanel" class="admin-panel">
+          <div class="admin-heading"><div><span>Dashboard</span><h1>Overview</h1></div></div>
+          <div class="stat-grid">
+            <article><span>Registered users</span><strong id="userCount">0</strong></article>
+            <article><span>Trilingual terms</span><strong id="termCount">0</strong></article>
+            <article><span>Most searched</span><strong id="mostSearched">—</strong></article>
+            <article><span>Quiz attempts</span><strong id="quizCount">0</strong></article>
+          </div>
+          <div class="admin-note">All data access is protected by Supabase Row-Level Security. Only accounts with the <code>admin</code> role can use this dashboard.</div>
+        </section>
+
+        <section id="dictionaryPanel" class="admin-panel" hidden>
+          <div class="admin-heading"><div><span>Dictionary</span><h1>Manage terms</h1></div></div>
+          <form id="termForm" class="term-form" novalidate>
+            <input id="termId" type="hidden">
+            <label>English term<input id="termEnglish" maxlength="80" required></label>
+            <label>Afaan Oromoo term<input id="termOromo" maxlength="80" required></label>
+            <label>Amharic term<input id="termAmharic" maxlength="80" required></label>
+            <label>Category<select id="termCategory">
+              <option>Programming</option><option>Networking</option><option>Cybersecurity</option>
+              <option>Hardware</option><option>AI</option><option>Data</option>
+              <option>Web Development</option><option>Operating Systems</option><option>Cloud Computing</option>
+            </select></label>
+            <label>English definition<textarea id="definitionEnglish" maxlength="600" required></textarea></label>
+            <label>Afaan Oromoo definition<textarea id="definitionOromo" maxlength="600" required></textarea></label>
+            <label>Amharic definition<textarea id="definitionAmharic" maxlength="600" required></textarea></label>
+            <label>English example<textarea id="exampleEnglish" maxlength="600" required></textarea></label>
+            <label>Afaan Oromoo example<textarea id="exampleOromo" maxlength="600" required></textarea></label>
+            <label>Amharic example<textarea id="exampleAmharic" maxlength="600" required></textarea></label>
+            <div class="form-actions">
+              <button id="saveTerm" type="submit">Save term</button>
+              <button id="resetTermForm" type="button">Clear</button>
+            </div>
+          </form>
+          <div id="termFormMessage" class="admin-message" role="status"></div>
+          <div id="termList" class="term-list"></div>
+        </section>
+
+        <section id="usersPanel" class="admin-panel" hidden>
+          <div class="admin-heading"><div><span>Accounts</span><h1>User management</h1></div></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Email</th><th>Registered</th><th>Status</th><th>Role</th><th>Action</th></tr></thead>
+              <tbody id="usersTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="moderationPanel" class="admin-panel" hidden>
+          <div class="admin-heading"><div><span>Review</span><h1>Moderation queue</h1></div></div>
+          <div id="moderationList" class="moderation-list"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div id="statusMessage" class="status-message" role="status" aria-live="polite"></div>
+  <script src="auth-config.js"></script>
+  <script src="auth.js"></script>
+  <script src="admin.js" defer></script>
+</body>
+</html>

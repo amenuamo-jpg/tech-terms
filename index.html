@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="om">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; media-src 'self'; upgrade-insecure-requests">
+  <meta name="theme-color" content="#0F766E">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="TechTerms">
+  <meta name="description" content="TechTerms — a trilingual computer and science dictionary in Afaan Oromoo, Amharic, and English.">
+  <title>TechTerms — Trilingual Technology Dictionary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section id="authGate" class="auth-gate" aria-labelledby="authTitle">
+    <div class="auth-card">
+      <a class="brand auth-brand" href="#" aria-label="TechTerms home">
+        <span class="brand-mark">T</span><span>TechTerms</span>
+      </a>
+      <div class="auth-language" aria-label="Authentication language">
+        <button type="button" data-auth-lang="om">Afaan Oromoo</button>
+        <button type="button" data-auth-lang="am">አማርኛ</button>
+        <button type="button" data-auth-lang="en">English</button>
+      </div>
+      <h1 id="authTitle" data-auth-i18n="signInTitle">Sign in to TechTerms</h1>
+      <div id="authTabs" class="auth-tabs" role="tablist">
+        <button id="authSignInTab" class="active" type="button" role="tab" aria-selected="true" data-auth-i18n="signInTab">Sign In</button>
+        <button id="authSignUpTab" type="button" role="tab" aria-selected="false" data-auth-i18n="signUpTab">Create Account</button>
+      </div>
+      <form id="authForm" class="auth-form" novalidate>
+        <label for="authEmail" data-auth-i18n="emailLabel">Email</label>
+        <input id="authEmail" type="email" autocomplete="email" maxlength="254" required data-auth-placeholder="emailLabel">
+        <label for="authPassword" data-auth-i18n="passwordLabel">Password</label>
+        <div class="password-field">
+          <input id="authPassword" type="password" autocomplete="current-password" minlength="8" maxlength="128" required>
+          <button id="authPasswordToggle" type="button" data-auth-i18n="showPassword">Show</button>
+        </div>
+        <div id="confirmPasswordGroup" class="confirm-password" hidden>
+          <label for="authConfirmPassword" data-auth-i18n="confirmLabel">Confirm password</label>
+          <input id="authConfirmPassword" type="password" autocomplete="new-password" minlength="8" maxlength="128">
+        </div>
+        <button id="forgotPassword" class="text-button" type="button" data-auth-i18n="forgot">Forgot password?</button>
+        <button id="authSubmit" class="auth-submit" type="submit" data-auth-i18n="signInAction">Sign In</button>
+      </form>
+      <div id="authAlternative" class="auth-alternative">
+        <div class="auth-divider"><span data-auth-i18n="orContinue">or</span></div>
+        <button id="googleSignIn" class="google-button" type="button">
+          <span class="google-mark" aria-hidden="true">G</span>
+          <span data-auth-i18n="continueGoogle">Continue with Google</span>
+        </button>
+      </div>
+      <form id="resetForm" class="auth-form" hidden novalidate>
+        <label for="resetEmail" data-auth-i18n="emailLabel">Email</label>
+        <input id="resetEmail" type="email" autocomplete="email" maxlength="254" required data-auth-placeholder="emailLabel">
+        <button id="resetSubmit" class="auth-submit" type="submit" data-auth-i18n="resetAction">Send reset email</button>
+        <button id="backToSignIn" class="text-button" type="button" data-auth-i18n="back">← Back to sign in</button>
+      </form>
+      <div id="authMessage" class="auth-message" role="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <div id="appShell" hidden>
+  <header class="site-header">
+    <a class="brand" href="#search" aria-label="TechTerms home">
+      <span class="brand-mark">T</span>
+      <span>TechTerms</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a class="nav-link active" href="#search" data-i18n="navSearch">Barbaadi</a>
+      <a class="nav-link" href="#flashcards" data-i18n="navFlashcards">Kaardii</a>
+      <a class="nav-link" href="#quiz" data-i18n="navQuiz">Kwiizii</a>
+    </nav>
+
+    <div class="header-actions">
+      <button id="installButton" class="install-button" type="button">Download App</button>
+      <div class="language-switcher">
+      <button id="languageButton" class="language-pill" type="button" aria-haspopup="true" aria-expanded="false">
+        <span class="dot"></span>
+        <span id="languageLabel">Afaan Oromoo</span>
+        <span aria-hidden="true">⌄</span>
+      </button>
+      <div id="languageMenu" class="language-menu" hidden>
+        <button type="button" data-lang="om">Afaan Oromoo</button>
+        <button type="button" data-lang="am">አማርኛ</button>
+        <button type="button" data-lang="en">English</button>
+      </div>
+      <div class="profile-switcher">
+        <button id="profileButton" class="profile-button" type="button" aria-haspopup="true">
+          <span id="profileEmail">Account</span><span aria-hidden="true">⌄</span>
+        </button>
+        <div id="profileMenu" class="profile-menu" hidden>
+          <a id="adminDashboardButton" href="admin.html" hidden>Admin Dashboard</a>
+          <button id="logoutButton" type="button" data-i18n="logout">Logout</button>
+        </div>
+      </div>
+      </div>
+    </div>
+  </header>
+
+  <aside id="installBanner" class="install-banner" hidden aria-live="polite">
+    <div>
+      <strong id="installBannerTitle">Install TechTerms</strong>
+      <span id="installBannerText">Use TechTerms offline from your home screen.</span>
+    </div>
+    <button id="installBannerButton" type="button" data-i18n="installAction">Install App</button>
+    <button id="closeInstallBanner" type="button" aria-label="Close install banner">×</button>
+  </aside>
+
+  <main>
+    <section class="hero" id="search">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>✦</span> <b data-i18n="heroBadge">JECHOOTA TEKNOOLOOJII BARUUF</b></div>
+        <h1>
+          <span data-i18n="headlinePrefix">Teknooloojii</span>
+          <em data-i18n="headlineEmphasis">afaan keetiin</em>
+          <span data-i18n="headlineSuffix">hubadhu.</span>
+        </h1>
+        <p data-i18n="heroSubtitle">Jecha kompiitaraa ykn saayinsii barbaadi; hiika Afaan Oromoo, Amaaraa fi Ingilizii argadhu.</p>
+      </div>
+
+      <div class="search-shell">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+        <input id="searchInput" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Jecha barbaadi — fakkeenya: database..." autocomplete="off" aria-label="Search terms">
+        <kbd>⌘ K</kbd>
+      </div>
+
+      <div class="quick-searches">
+        <span data-i18n="quickLabel">Salphaan:</span>
+        <button type="button" data-search="Database">Database</button>
+        <button type="button" data-search="Algorithm">Algorithm</button>
+        <button type="button" data-search="Computer">Computer</button>
+      </div>
+    </section>
+
+    <section class="results-section" aria-labelledby="resultsTitle">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker" data-i18n="resultsKicker">Bu'aa barbaacha</span>
+          <h2 id="resultsTitle" data-i18n="resultsTitle">Jechoota barbaadaman</h2>
+        </div>
+        <span id="resultCount" class="result-count"></span>
+      </div>
+
+      <div id="letterFilter" class="letter-filter" aria-label="A-Z letter filter"></div>
+      <div id="categoryFilter" class="category-filter" aria-label="Category filter"></div>
+      <div id="termGrid" class="term-grid"></div>
+      <div id="emptyState" class="empty-state" hidden>
+        <span>?</span>
+        <h3 data-i18n="emptyTitle">Jecha hin arganne</h3>
+        <p data-i18n="emptyText">Qubeewwan biraa yaali ykn jecha tokko filadhu.</p>
+      </div>
+    </section>
+
+    <section class="study-section" id="flashcards">
+      <div class="study-copy">
+        <span class="section-kicker" data-i18n="flashcardsKicker">Kaardii yaadannaa</span>
+        <h2>
+          <span data-i18n="flashcardsTitlePrefix">Jecha tokkoon</span>
+          <em data-i18n="flashcardsTitleEmphasis">guyyaa keessan</em>
+          <span data-i18n="flashcardsTitleSuffix">baradhaa.</span>
+        </h2>
+        <p data-i18n="flashcardsText">Kaardii tuqii hiika isaa ilaali. Jechoota afaan sadii irratti hojii godhi.</p>
+        <div class="study-stats">
+          <span><strong id="cardCount">0</strong> <span data-i18n="cardCountLabel">kaardii</span></span>
+          <span><strong id="studiedCount">0</strong> <span data-i18n="studiedCountLabel">baratame</span></span>
+        </div>
+      </div>
+
+      <div class="flashcard-wrap">
+        <div id="flashcard" class="flashcard" tabindex="0" role="button" aria-label="Flip flashcard">
+          <div class="card-face card-front">
+            <span id="flashcardFrontLabel" class="card-label">AFAAN OROMOO</span>
+            <h3 id="flashcardFrontTerm"></h3>
+            <p id="flashcardFrontCategory"></p>
+            <small data-i18n="flipHint">Hiika ilaaluuf tuqi</small>
+          </div>
+          <div class="card-face card-back">
+            <span class="card-label" data-i18n="translationsLabel">HIIKA AFAN SADII</span>
+            <div class="flashcard-translations">
+              <div><b>English</b><span id="flashcardEnglish"></span></div>
+              <div><b>Afaan Oromoo</b><span id="flashcardOromo"></span></div>
+              <div><b>አማርኛ</b><span id="flashcardAmharic"></span></div>
+            </div>
+            <p id="flashcardDefinition"></p>
+            <small data-i18n="flipBackHint">Gara duubaatti deebi'uuf tuqi</small>
+          </div>
+        </div>
+        <div class="card-controls">
+          <button id="prevCard" type="button" aria-label="Previous card" data-i18n="previous">← Dura</button>
+          <button id="markStudied" type="button" data-i18n="markStudied">Baradhe ✓</button>
+          <button id="shuffleCard" type="button" data-i18n="shuffle">Shuffle ↻</button>
+          <button id="nextCard" type="button" aria-label="Next card" data-i18n="next">Itti aanu →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="quiz">
+      <div class="quiz-header">
+        <div>
+          <span class="section-kicker" data-i18n="quizKicker">Kwiizii gaafii</span>
+          <h2>
+            <span data-i18n="quizTitlePrefix">Beekumsa keessan</span>
+            <em data-i18n="quizTitleEmphasis">qoradhaa.</em>
+          </h2>
+        </div>
+        <div class="quiz-progress">
+          <span id="quizProgressText">Gaafii 1 / 5</span>
+          <div><i id="quizProgressBar"></i></div>
+        </div>
+      </div>
+
+      <div id="quizCard" class="quiz-card">
+        <div class="quiz-top">
+          <span id="quizCategory" class="quiz-category"></span>
+          <span id="quizScore" class="quiz-score">Qabxii: 0</span>
+        </div>
+        <h3 id="quizQuestion"></h3>
+        <div id="quizOptions" class="quiz-options"></div>
+        <div id="quizFeedback" class="quiz-feedback" aria-live="polite"></div>
+        <button id="nextQuestion" class="next-question" type="button" hidden data-i18n="quizNext">Gaafii itti aanu →</button>
+      </div>
+
+      <div id="quizComplete" class="quiz-complete" hidden>
+        <span class="complete-icon">✓</span>
+        <h3 data-i18n="quizCompleteTitle">Kwiizii xumurame!</h3>
+        <p id="finalScore"></p>
+        <button id="restartQuiz" type="button" data-i18n="quizRestart">Ammas hojjedhu</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#search"><span class="brand-mark">T</span><span>TechTerms</span></a>
+    <p data-i18n="footerText">Barnootaaf, walitti qabameef — Afaan Oromoo, Amaaraa fi Ingilizii keessatti.</p>
+  </footer>
+  </div>
+
+  <div id="statusMessage" class="status-message" role="status" aria-live="polite"></div>
+  <script src="auth-config.js"></script>
+  <script src="auth.js"></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,2602 @@
+[
+    {
+        "id":  "tt-a-001",
+        "letter":  "A",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Access",
+                     "oromo":  "Dhaabbii",
+                     "amharic":  "አክሴስ"
+                 },
+        "definition":  {
+                           "english":  "Access is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Dhaabbii jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "አክሴስ የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Access when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Dhaabbii yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ አክሴስ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-a-002",
+        "letter":  "A",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "API",
+                     "oromo":  "API",
+                     "amharic":  "ኤፒአይ"
+                 },
+        "definition":  {
+                           "english":  "API is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "API jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኤፒአይ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use API when building a school Web Development project.",
+                        "oromo":  "Barataa API yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ኤፒአይ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-a-003",
+        "letter":  "A",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Array",
+                     "oromo":  "Tarree",
+                     "amharic":  "አረይ"
+                 },
+        "definition":  {
+                           "english":  "Array is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Tarree jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "አረይ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Array when building a school Programming project.",
+                        "oromo":  "Barataa Tarree yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ አረይ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-a-004",
+        "letter":  "A",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Authentication",
+                     "oromo":  "Mirkaneessa",
+                     "amharic":  "ማረጋገጫ"
+                 },
+        "definition":  {
+                           "english":  "Authentication is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Mirkaneessa jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ማረጋገጫ የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Authentication when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Mirkaneessa yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ማረጋገጫ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-a-005",
+        "letter":  "A",
+        "category":  "AI",
+        "term":  {
+                     "english":  "Automation",
+                     "oromo":  "Ofumaan hojjetuu",
+                     "amharic":  "አውቶሜሽን"
+                 },
+        "definition":  {
+                           "english":  "Automation is a ai concept that helps explain an important part of modern technology.",
+                           "oromo":  "Ofumaan hojjetuu jecha AI kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "አውቶሜሽን የAI ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Automation when building a school AI project.",
+                        "oromo":  "Barataa Ofumaan hojjetuu yeroo pirojektii AI mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት AI ፕሮጀክት ሲሰራ አውቶሜሽን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-b-006",
+        "letter":  "B",
+        "category":  "Data",
+        "term":  {
+                     "english":  "Backup",
+                     "oromo":  "Kuusaa duubaa",
+                     "amharic":  "ተተኪ"
+                 },
+        "definition":  {
+                           "english":  "Backup is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Kuusaa duubaa jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ተተኪ የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Backup when building a school Data project.",
+                        "oromo":  "Barataa Kuusaa duubaa yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ተተኪ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-b-007",
+        "letter":  "B",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Binary",
+                     "oromo":  "Lamaan",
+                     "amharic":  "ባይነሪ"
+                 },
+        "definition":  {
+                           "english":  "Binary is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Lamaan jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ባይነሪ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Binary when building a school Programming project.",
+                        "oromo":  "Barataa Lamaan yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ባይነሪ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-b-008",
+        "letter":  "B",
+        "category":  "Data",
+        "term":  {
+                     "english":  "Blockchain",
+                     "oromo":  "Madaa dabalamaa",
+                     "amharic":  "ብሎክቼይን"
+                 },
+        "definition":  {
+                           "english":  "Blockchain is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Madaa dabalamaa jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ብሎክቼይን የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Blockchain when building a school Data project.",
+                        "oromo":  "Barataa Madaa dabalamaa yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ብሎክቼይን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-b-009",
+        "letter":  "B",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Boolean",
+                     "oromo":  "Dhugaa/soba",
+                     "amharic":  "ቦሊያን"
+                 },
+        "definition":  {
+                           "english":  "Boolean is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Dhugaa/soba jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ቦሊያን የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Boolean when building a school Programming project.",
+                        "oromo":  "Barataa Dhugaa/soba yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ቦሊያን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-b-010",
+        "letter":  "B",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Browser",
+                     "oromo":  "Browsarii",
+                     "amharic":  "ብራውዘር"
+                 },
+        "definition":  {
+                           "english":  "Browser is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Browsarii jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ብራውዘር የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Browser when building a school Web Development project.",
+                        "oromo":  "Barataa Browsarii yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ብራውዘር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-c-011",
+        "letter":  "C",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Cache",
+                     "oromo":  "Kuusa saffisaa",
+                     "amharic":  "ካሽ"
+                 },
+        "definition":  {
+                           "english":  "Cache is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Kuusa saffisaa jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ካሽ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Cache when building a school Web Development project.",
+                        "oromo":  "Barataa Kuusa saffisaa yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ካሽ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-c-012",
+        "letter":  "C",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Cloud",
+                     "oromo":  "Duumessa",
+                     "amharic":  "ክላውድ"
+                 },
+        "definition":  {
+                           "english":  "Cloud is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Duumessa jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ክላውድ የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Cloud when building a school Networking project.",
+                        "oromo":  "Barataa Duumessa yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ክላውድ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-c-013",
+        "letter":  "C",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Compiler",
+                     "oromo":  "Walitti qabu",
+                     "amharic":  "ኮምፓይለር"
+                 },
+        "definition":  {
+                           "english":  "Compiler is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Walitti qabu jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኮምፓይለር የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Compiler when building a school Programming project.",
+                        "oromo":  "Barataa Walitti qabu yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ኮምፓይለር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-c-014",
+        "letter":  "C",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Cookie",
+                     "oromo":  "Kuki",
+                     "amharic":  "ኩኪ"
+                 },
+        "definition":  {
+                           "english":  "Cookie is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Kuki jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኩኪ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Cookie when building a school Web Development project.",
+                        "oromo":  "Barataa Kuki yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ኩኪ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-c-015",
+        "letter":  "C",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Cybersecurity",
+                     "oromo":  "Nageenya intarneetii",
+                     "amharic":  "ሳይበር ደህንነት"
+                 },
+        "definition":  {
+                           "english":  "Cybersecurity is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Nageenya intarneetii jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሳይበር ደህንነት የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Cybersecurity when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Nageenya intarneetii yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ሳይበር ደህንነት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-d-017",
+        "letter":  "D",
+        "category":  "Data",
+        "term":  {
+                     "english":  "Data",
+                     "oromo":  "Odeeffannoo",
+                     "amharic":  "ዳታ"
+                 },
+        "definition":  {
+                           "english":  "Data is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Odeeffannoo jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዳታ የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Data when building a school Data project.",
+                        "oromo":  "Barataa Odeeffannoo yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ዳታ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-d-016",
+        "letter":  "D",
+        "category":  "Data",
+        "term":  {
+                     "english":  "Database",
+                     "oromo":  "Kuusa odeeffannoo",
+                     "amharic":  "ዳታቤዝ"
+                 },
+        "definition":  {
+                           "english":  "Database is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Kuusa odeeffannoo jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዳታቤዝ የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Database when building a school Data project.",
+                        "oromo":  "Barataa Kuusa odeeffannoo yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ዳታቤዝ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-d-018",
+        "letter":  "D",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Debugging",
+                     "oromo":  "Dogoggora sirreessuu",
+                     "amharic":  "ዲባግ"
+                 },
+        "definition":  {
+                           "english":  "Debugging is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Dogoggora sirreessuu jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዲባግ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Debugging when building a school Programming project.",
+                        "oromo":  "Barataa Dogoggora sirreessuu yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ዲባግ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-d-019",
+        "letter":  "D",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Deployment",
+                     "oromo":  "Biyya qopheessaa",
+                     "amharic":  "ዲፕሎይመንት"
+                 },
+        "definition":  {
+                           "english":  "Deployment is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Biyya qopheessaa jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዲፕሎይመንት የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Deployment when building a school Web Development project.",
+                        "oromo":  "Barataa Biyya qopheessaa yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ዲፕሎይመንት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-d-020",
+        "letter":  "D",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Domain",
+                     "oromo":  "Domeenii",
+                     "amharic":  "ዶሜይን"
+                 },
+        "definition":  {
+                           "english":  "Domain is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Domeenii jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዶሜይን የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Domain when building a school Networking project.",
+                        "oromo":  "Barataa Domeenii yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ዶሜይን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-e-021",
+        "letter":  "E",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Encryption",
+                     "oromo":  "Icciitii gochuu",
+                     "amharic":  "ኢንክሪፕሽን"
+                 },
+        "definition":  {
+                           "english":  "Encryption is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Icciitii gochuu jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኢንክሪፕሽን የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Encryption when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Icciitii gochuu yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ኢንክሪፕሽን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-e-022",
+        "letter":  "E",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Endpoint",
+                     "oromo":  "Xumura walitti hidhuu",
+                     "amharic":  "አጫጭር ነጥብ"
+                 },
+        "definition":  {
+                           "english":  "Endpoint is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Xumura walitti hidhuu jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "አጫጭር ነጥብ የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Endpoint when building a school Networking project.",
+                        "oromo":  "Barataa Xumura walitti hidhuu yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ አጫጭር ነጥብ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-e-023",
+        "letter":  "E",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Ethernet",
+                     "oromo":  "Eetharneetii",
+                     "amharic":  "ኢተርኔት"
+                 },
+        "definition":  {
+                           "english":  "Ethernet is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Eetharneetii jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኢተርኔት የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Ethernet when building a school Networking project.",
+                        "oromo":  "Barataa Eetharneetii yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ኢተርኔት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-e-024",
+        "letter":  "E",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Exception",
+                     "oromo":  "Haala addaa",
+                     "amharic":  "ኤክሴፕሽን"
+                 },
+        "definition":  {
+                           "english":  "Exception is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Haala addaa jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኤክሴፕሽን የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Exception when building a school Programming project.",
+                        "oromo":  "Barataa Haala addaa yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ኤክሴፕሽን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-e-025",
+        "letter":  "E",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Execution",
+                     "oromo":  "Raawwii",
+                     "amharic":  "አፈፃፀም"
+                 },
+        "definition":  {
+                           "english":  "Execution is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Raawwii jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "አፈፃፀም የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Execution when building a school Programming project.",
+                        "oromo":  "Barataa Raawwii yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ አፈፃፀም ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-f-026",
+        "letter":  "F",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Firewall",
+                     "oromo":  "Dhagaa ibiddaa",
+                     "amharic":  "ፋየርዎል"
+                 },
+        "definition":  {
+                           "english":  "Firewall is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Dhagaa ibiddaa jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ፋየርዎል የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Firewall when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Dhagaa ibiddaa yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ፋየርዎል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-f-027",
+        "letter":  "F",
+        "category":  "Hardware",
+        "term":  {
+                     "english":  "Firmware",
+                     "oromo":  "Sagantaa meeshaa",
+                     "amharic":  "ፈርምዌር"
+                 },
+        "definition":  {
+                           "english":  "Firmware is a hardware concept that helps explain an important part of modern technology.",
+                           "oromo":  "Sagantaa meeshaa jecha Hardware kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ፈርምዌር የHardware ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Firmware when building a school Hardware project.",
+                        "oromo":  "Barataa Sagantaa meeshaa yeroo pirojektii Hardware mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Hardware ፕሮጀክት ሲሰራ ፈርምዌር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-f-028",
+        "letter":  "F",
+        "category":  "Data",
+        "term":  {
+                     "english":  "Folder",
+                     "oromo":  "Galmee",
+                     "amharic":  "ፎልደር"
+                 },
+        "definition":  {
+                           "english":  "Folder is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Galmee jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ፎልደር የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Folder when building a school Data project.",
+                        "oromo":  "Barataa Galmee yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ፎልደር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-f-029",
+        "letter":  "F",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Framework",
+                     "oromo":  "Qabiyyee hojii",
+                     "amharic":  "ፍሬምወርክ"
+                 },
+        "definition":  {
+                           "english":  "Framework is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Qabiyyee hojii jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ፍሬምወርክ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Framework when building a school Programming project.",
+                        "oromo":  "Barataa Qabiyyee hojii yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ፍሬምወርክ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-f-030",
+        "letter":  "F",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Function",
+                     "oromo":  "Dalaga",
+                     "amharic":  "ፋንክሽን"
+                 },
+        "definition":  {
+                           "english":  "Function is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Dalaga jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ፋንክሽን የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Function when building a school Programming project.",
+                        "oromo":  "Barataa Dalaga yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ፋንክሽን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-g-031",
+        "letter":  "G",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Gateway",
+                     "oromo":  "Balbala",
+                     "amharic":  "ጌትዌይ"
+                 },
+        "definition":  {
+                           "english":  "Gateway is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Balbala jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ጌትዌይ የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Gateway when building a school Networking project.",
+                        "oromo":  "Barataa Balbala yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ጌትዌይ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-g-032",
+        "letter":  "G",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Git",
+                     "oromo":  "Git",
+                     "amharic":  "ጂት"
+                 },
+        "definition":  {
+                           "english":  "Git is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Git jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ጂት የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Git when building a school Programming project.",
+                        "oromo":  "Barataa Git yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ጂት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-g-033",
+        "letter":  "G",
+        "category":  "Hardware",
+        "term":  {
+                     "english":  "GPU",
+                     "oromo":  "GPU",
+                     "amharic":  "ጂፒዩ"
+                 },
+        "definition":  {
+                           "english":  "GPU is a hardware concept that helps explain an important part of modern technology.",
+                           "oromo":  "GPU jecha Hardware kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ጂፒዩ የHardware ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use GPU when building a school Hardware project.",
+                        "oromo":  "Barataa GPU yeroo pirojektii Hardware mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Hardware ፕሮጀክት ሲሰራ ጂፒዩ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-g-034",
+        "letter":  "G",
+        "category":  "Data",
+        "term":  {
+                     "english":  "Graph",
+                     "oromo":  "Graafii",
+                     "amharic":  "ግራፍ"
+                 },
+        "definition":  {
+                           "english":  "Graph is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Graafii jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ግራፍ የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Graph when building a school Data project.",
+                        "oromo":  "Barataa Graafii yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ግራፍ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-g-035",
+        "letter":  "G",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "GUI",
+                     "oromo":  "Fuula fayyadamaa",
+                     "amharic":  "ጂዩአይ"
+                 },
+        "definition":  {
+                           "english":  "GUI is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Fuula fayyadamaa jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ጂዩአይ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use GUI when building a school Web Development project.",
+                        "oromo":  "Barataa Fuula fayyadamaa yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ጂዩአይ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-h-036",
+        "letter":  "H",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Hash",
+                     "oromo":  "Hashii",
+                     "amharic":  "ሃሽ"
+                 },
+        "definition":  {
+                           "english":  "Hash is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Hashii jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሃሽ የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Hash when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Hashii yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ሃሽ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-h-037",
+        "letter":  "H",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Heap",
+                     "oromo":  "Tuula",
+                     "amharic":  "ሄፕ"
+                 },
+        "definition":  {
+                           "english":  "Heap is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Tuula jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሄፕ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Heap when building a school Programming project.",
+                        "oromo":  "Barataa Tuula yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ሄፕ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-h-038",
+        "letter":  "H",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Hosting",
+                     "oromo":  "Hostiingii",
+                     "amharic":  "ሆስቲንግ"
+                 },
+        "definition":  {
+                           "english":  "Hosting is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Hostiingii jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሆስቲንግ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Hosting when building a school Web Development project.",
+                        "oromo":  "Barataa Hostiingii yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ሆስቲንግ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-h-039",
+        "letter":  "H",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "HTML",
+                     "oromo":  "HTML",
+                     "amharic":  "ኤችቲኤምኤል"
+                 },
+        "definition":  {
+                           "english":  "HTML is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "HTML jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኤችቲኤምኤል የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use HTML when building a school Web Development project.",
+                        "oromo":  "Barataa HTML yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ኤችቲኤምኤል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-h-040",
+        "letter":  "H",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Hyperlink",
+                     "oromo":  "Hidha walitti",
+                     "amharic":  "ሃይፐርሊንክ"
+                 },
+        "definition":  {
+                           "english":  "Hyperlink is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Hidha walitti jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሃይፐርሊንክ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Hyperlink when building a school Web Development project.",
+                        "oromo":  "Barataa Hidha walitti yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ሃይፐርሊንክ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-i-041",
+        "letter":  "I",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Icon",
+                     "oromo":  "Mallatto",
+                     "amharic":  "አዶ"
+                 },
+        "definition":  {
+                           "english":  "Icon is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Mallatto jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "አዶ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Icon when building a school Web Development project.",
+                        "oromo":  "Barataa Mallatto yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ አዶ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-i-042",
+        "letter":  "I",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Input",
+                     "oromo":  "Galcha",
+                     "amharic":  "ግብአት"
+                 },
+        "definition":  {
+                           "english":  "Input is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Galcha jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ግብአት የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Input when building a school Programming project.",
+                        "oromo":  "Barataa Galcha yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ግብአት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-i-043",
+        "letter":  "I",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Interface",
+                     "oromo":  "Fuula walitti",
+                     "amharic":  "በይነገጽ"
+                 },
+        "definition":  {
+                           "english":  "Interface is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Fuula walitti jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "በይነገጽ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Interface when building a school Programming project.",
+                        "oromo":  "Barataa Fuula walitti yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ በይነገጽ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-i-044",
+        "letter":  "I",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Internet",
+                     "oromo":  "Intarneetii",
+                     "amharic":  "ኢንተርኔት"
+                 },
+        "definition":  {
+                           "english":  "Internet is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Intarneetii jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኢንተርኔት የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Internet when building a school Networking project.",
+                        "oromo":  "Barataa Intarneetii yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ኢንተርኔት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-i-045",
+        "letter":  "I",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "IP Address",
+                     "oromo":  "Teessoo IP",
+                     "amharic":  "አይፒ አድራሻ"
+                 },
+        "definition":  {
+                           "english":  "IP Address is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Teessoo IP jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "አይፒ አድራሻ የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use IP Address when building a school Networking project.",
+                        "oromo":  "Barataa Teessoo IP yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ አይፒ አድራሻ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-j-046",
+        "letter":  "J",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "JavaScript",
+                     "oromo":  "JavaScript",
+                     "amharic":  "ጃቫስክሪፕት"
+                 },
+        "definition":  {
+                           "english":  "JavaScript is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "JavaScript jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ጃቫስክሪፕት የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use JavaScript when building a school Web Development project.",
+                        "oromo":  "Barataa JavaScript yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ጃቫስክሪፕት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-j-047",
+        "letter":  "J",
+        "category":  "Data",
+        "term":  {
+                     "english":  "JSON",
+                     "oromo":  "JSON",
+                     "amharic":  "ጄሰን"
+                 },
+        "definition":  {
+                           "english":  "JSON is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "JSON jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ጄሰን የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use JSON when building a school Data project.",
+                        "oromo":  "Barataa JSON yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ጄሰን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-j-049",
+        "letter":  "J",
+        "category":  "AI",
+        "term":  {
+                     "english":  "Jupyter",
+                     "oromo":  "Jupyter",
+                     "amharic":  "ጁፒተር"
+                 },
+        "definition":  {
+                           "english":  "Jupyter is a ai concept that helps explain an important part of modern technology.",
+                           "oromo":  "Jupyter jecha AI kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ጁፒተር የAI ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Jupyter when building a school AI project.",
+                        "oromo":  "Barataa Jupyter yeroo pirojektii AI mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት AI ፕሮጀክት ሲሰራ ጁፒተር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-j-048",
+        "letter":  "J",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "JVM",
+                     "oromo":  "JVM",
+                     "amharic":  "ጄቪኤም"
+                 },
+        "definition":  {
+                           "english":  "JVM is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "JVM jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ጄቪኤም የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use JVM when building a school Programming project.",
+                        "oromo":  "Barataa JVM yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ጄቪኤም ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-j-050",
+        "letter":  "J",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "JWT",
+                     "oromo":  "JWT",
+                     "amharic":  "ጄዎቲ"
+                 },
+        "definition":  {
+                           "english":  "JWT is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "JWT jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ጄዎቲ የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use JWT when building a school Cybersecurity project.",
+                        "oromo":  "Barataa JWT yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ጄዎቲ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-k-051",
+        "letter":  "K",
+        "category":  "Operating Systems",
+        "term":  {
+                     "english":  "Kernel",
+                     "oromo":  "Hundaa",
+                     "amharic":  "ከርነል"
+                 },
+        "definition":  {
+                           "english":  "Kernel is a operating systems concept that helps explain an important part of modern technology.",
+                           "oromo":  "Hundaa jecha Operating Systems kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ከርነል የOperating Systems ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Kernel when building a school Operating Systems project.",
+                        "oromo":  "Barataa Hundaa yeroo pirojektii Operating Systems mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Operating Systems ፕሮጀክት ሲሰራ ከርነል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-k-052",
+        "letter":  "K",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Key",
+                     "oromo":  "Furtuu",
+                     "amharic":  "ቁልፍ"
+                 },
+        "definition":  {
+                           "english":  "Key is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Furtuu jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ቁልፍ የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Key when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Furtuu yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ቁልፍ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-k-053",
+        "letter":  "K",
+        "category":  "Hardware",
+        "term":  {
+                     "english":  "Keyboard",
+                     "oromo":  "Kiboodii",
+                     "amharic":  "የቁልፍ ሰሌዳ"
+                 },
+        "definition":  {
+                           "english":  "Keyboard is a hardware concept that helps explain an important part of modern technology.",
+                           "oromo":  "Kiboodii jecha Hardware kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የቁልፍ ሰሌዳ የHardware ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Keyboard when building a school Hardware project.",
+                        "oromo":  "Barataa Kiboodii yeroo pirojektii Hardware mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Hardware ፕሮጀክት ሲሰራ የቁልፍ ሰሌዳ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-k-054",
+        "letter":  "K",
+        "category":  "AI",
+        "term":  {
+                     "english":  "Knowledge Base",
+                     "oromo":  "Kuusa beekumsaa",
+                     "amharic":  "የእውቀት ቤዝ"
+                 },
+        "definition":  {
+                           "english":  "Knowledge Base is a ai concept that helps explain an important part of modern technology.",
+                           "oromo":  "Kuusa beekumsaa jecha AI kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የእውቀት ቤዝ የAI ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Knowledge Base when building a school AI project.",
+                        "oromo":  "Barataa Kuusa beekumsaa yeroo pirojektii AI mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት AI ፕሮጀክት ሲሰራ የእውቀት ቤዝ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-k-055",
+        "letter":  "K",
+        "category":  "Cloud Computing",
+        "term":  {
+                     "english":  "Kubernetes",
+                     "oromo":  "Kubernetes",
+                     "amharic":  "ኩበርኔትስ"
+                 },
+        "definition":  {
+                           "english":  "Kubernetes is a cloud computing concept that helps explain an important part of modern technology.",
+                           "oromo":  "Kubernetes jecha Cloud Computing kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኩበርኔትስ የCloud Computing ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Kubernetes when building a school Cloud Computing project.",
+                        "oromo":  "Barataa Kubernetes yeroo pirojektii Cloud Computing mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cloud Computing ፕሮጀክት ሲሰራ ኩበርኔትስ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-l-056",
+        "letter":  "L",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "LAN",
+                     "oromo":  "LAN",
+                     "amharic":  "ላን"
+                 },
+        "definition":  {
+                           "english":  "LAN is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "LAN jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ላን የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use LAN when building a school Networking project.",
+                        "oromo":  "Barataa LAN yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ላን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-l-060",
+        "letter":  "L",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Latency",
+                     "oromo":  "Turtii",
+                     "amharic":  "መዘግየት"
+                 },
+        "definition":  {
+                           "english":  "Latency is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Turtii jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "መዘግየት የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Latency when building a school Networking project.",
+                        "oromo":  "Barataa Turtii yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ መዘግየት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-l-057",
+        "letter":  "L",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Library",
+                     "oromo":  "Mana kitaabaa",
+                     "amharic":  "ቤተ-መጻሕፍት"
+                 },
+        "definition":  {
+                           "english":  "Library is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Mana kitaabaa jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ቤተ-መጻሕፍት የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Library when building a school Programming project.",
+                        "oromo":  "Barataa Mana kitaabaa yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ቤተ-መጻሕፍት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-l-058",
+        "letter":  "L",
+        "category":  "Operating Systems",
+        "term":  {
+                     "english":  "Linux",
+                     "oromo":  "Linux",
+                     "amharic":  "ሊኑክስ"
+                 },
+        "definition":  {
+                           "english":  "Linux is a operating systems concept that helps explain an important part of modern technology.",
+                           "oromo":  "Linux jecha Operating Systems kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሊኑክስ የOperating Systems ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Linux when building a school Operating Systems project.",
+                        "oromo":  "Barataa Linux yeroo pirojektii Operating Systems mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Operating Systems ፕሮጀክት ሲሰራ ሊኑክስ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-l-059",
+        "letter":  "L",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Loop",
+                     "oromo":  "Marsaa",
+                     "amharic":  "ሉፕ"
+                 },
+        "definition":  {
+                           "english":  "Loop is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Marsaa jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሉፕ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Loop when building a school Programming project.",
+                        "oromo":  "Barataa Marsaa yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ሉፕ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-m-061",
+        "letter":  "M",
+        "category":  "AI",
+        "term":  {
+                     "english":  "Machine Learning",
+                     "oromo":  "Barnoota meeshaa",
+                     "amharic":  "ማሽን ለማንግ"
+                 },
+        "definition":  {
+                           "english":  "Machine Learning is a ai concept that helps explain an important part of modern technology.",
+                           "oromo":  "Barnoota meeshaa jecha AI kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ማሽን ለማንግ የAI ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Machine Learning when building a school AI project.",
+                        "oromo":  "Barataa Barnoota meeshaa yeroo pirojektii AI mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት AI ፕሮጀክት ሲሰራ ማሽን ለማንግ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-m-062",
+        "letter":  "M",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Malware",
+                     "oromo":  "Sagantaa balaa",
+                     "amharic":  "ማልዌር"
+                 },
+        "definition":  {
+                           "english":  "Malware is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Sagantaa balaa jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ማልዌር የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Malware when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Sagantaa balaa yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ማልዌር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-m-063",
+        "letter":  "M",
+        "category":  "Hardware",
+        "term":  {
+                     "english":  "Memory",
+                     "oromo":  "Yaadannoo",
+                     "amharic":  "ማህደረ ትውስታ"
+                 },
+        "definition":  {
+                           "english":  "Memory is a hardware concept that helps explain an important part of modern technology.",
+                           "oromo":  "Yaadannoo jecha Hardware kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ማህደረ ትውስታ የHardware ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Memory when building a school Hardware project.",
+                        "oromo":  "Barataa Yaadannoo yeroo pirojektii Hardware mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Hardware ፕሮጀክት ሲሰራ ማህደረ ትውስታ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-m-064",
+        "letter":  "M",
+        "category":  "Data",
+        "term":  {
+                     "english":  "Metadata",
+                     "oromo":  "Odeeffannoo odeeffannoo",
+                     "amharic":  "ሜታዳታ"
+                 },
+        "definition":  {
+                           "english":  "Metadata is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Odeeffannoo odeeffannoo jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሜታዳታ የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Metadata when building a school Data project.",
+                        "oromo":  "Barataa Odeeffannoo odeeffannoo yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ሜታዳታ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-m-065",
+        "letter":  "M",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Middleware",
+                     "oromo":  "Gidduu sagantaa",
+                     "amharic":  "ሚድልዌር"
+                 },
+        "definition":  {
+                           "english":  "Middleware is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Gidduu sagantaa jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሚድልዌር የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Middleware when building a school Web Development project.",
+                        "oromo":  "Barataa Gidduu sagantaa yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ሚድልዌር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-n-070",
+        "letter":  "N",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Namespace",
+                     "oromo":  "Maqaa bakka",
+                     "amharic":  "ኔምስፔስ"
+                 },
+        "definition":  {
+                           "english":  "Namespace is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Maqaa bakka jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኔምስፔስ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Namespace when building a school Programming project.",
+                        "oromo":  "Barataa Maqaa bakka yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ኔምስፔስ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-n-066",
+        "letter":  "N",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Network",
+                     "oromo":  "Walitti hidhamuu",
+                     "amharic":  "አውታር"
+                 },
+        "definition":  {
+                           "english":  "Network is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Walitti hidhamuu jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "አውታር የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Network when building a school Networking project.",
+                        "oromo":  "Barataa Walitti hidhamuu yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ አውታር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-n-067",
+        "letter":  "N",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Node",
+                     "oromo":  "Bubbee",
+                     "amharic":  "ኖድ"
+                 },
+        "definition":  {
+                           "english":  "Node is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Bubbee jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኖድ የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Node when building a school Networking project.",
+                        "oromo":  "Barataa Bubbee yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ኖድ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-n-068",
+        "letter":  "N",
+        "category":  "AI",
+        "term":  {
+                     "english":  "Notebook",
+                     "oromo":  "Galmee hojii",
+                     "amharic":  "ኖትቡክ"
+                 },
+        "definition":  {
+                           "english":  "Notebook is a ai concept that helps explain an important part of modern technology.",
+                           "oromo":  "Galmee hojii jecha AI kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኖትቡክ የAI ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Notebook when building a school AI project.",
+                        "oromo":  "Barataa Galmee hojii yeroo pirojektii AI mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት AI ፕሮጀክት ሲሰራ ኖትቡክ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-n-069",
+        "letter":  "N",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Null",
+                     "oromo":  "Duwwaa",
+                     "amharic":  "ኑል"
+                 },
+        "definition":  {
+                           "english":  "Null is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Duwwaa jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኑል የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Null when building a school Programming project.",
+                        "oromo":  "Barataa Duwwaa yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ኑል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-o-075",
+        "letter":  "O",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "OAuth",
+                     "oromo":  "OAuth",
+                     "amharic":  "ኦኦት"
+                 },
+        "definition":  {
+                           "english":  "OAuth is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "OAuth jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኦኦት የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use OAuth when building a school Cybersecurity project.",
+                        "oromo":  "Barataa OAuth yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ኦኦት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-o-071",
+        "letter":  "O",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Object",
+                     "oromo":  "Wanta",
+                     "amharic":  "ኦብጀክት"
+                 },
+        "definition":  {
+                           "english":  "Object is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Wanta jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኦብጀክት የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Object when building a school Programming project.",
+                        "oromo":  "Barataa Wanta yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ኦብጀክት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-o-072",
+        "letter":  "O",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Open Source",
+                     "oromo":  "Madda banaa",
+                     "amharic":  "ክፍት ምንጭ"
+                 },
+        "definition":  {
+                           "english":  "Open Source is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Madda banaa jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ክፍት ምንጭ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Open Source when building a school Programming project.",
+                        "oromo":  "Barataa Madda banaa yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ክፍት ምንጭ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-o-073",
+        "letter":  "O",
+        "category":  "Operating Systems",
+        "term":  {
+                     "english":  "Operating System",
+                     "oromo":  "Sirna hojii",
+                     "amharic":  "ኦፕሬቲንግ ሲስተም"
+                 },
+        "definition":  {
+                           "english":  "Operating System is a operating systems concept that helps explain an important part of modern technology.",
+                           "oromo":  "Sirna hojii jecha Operating Systems kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኦፕሬቲንግ ሲስተም የOperating Systems ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Operating System when building a school Operating Systems project.",
+                        "oromo":  "Barataa Sirna hojii yeroo pirojektii Operating Systems mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Operating Systems ፕሮጀክት ሲሰራ ኦፕሬቲንግ ሲስተም ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-o-074",
+        "letter":  "O",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Optimization",
+                     "oromo":  "Fooyya\u0027iinsa",
+                     "amharic":  "ማመቻቸት"
+                 },
+        "definition":  {
+                           "english":  "Optimization is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Fooyya\u0027iinsa jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ማመቻቸት የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Optimization when building a school Programming project.",
+                        "oromo":  "Barataa Fooyya\u0027iinsa yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ማመቻቸት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-p-076",
+        "letter":  "P",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Packet",
+                     "oromo":  "Paakeetii",
+                     "amharic":  "ፓኬት"
+                 },
+        "definition":  {
+                           "english":  "Packet is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Paakeetii jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ፓኬት የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Packet when building a school Networking project.",
+                        "oromo":  "Barataa Paakeetii yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ፓኬት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-p-077",
+        "letter":  "P",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Password",
+                     "oromo":  "Jecha iccitii",
+                     "amharic":  "የይለፍ ቃል"
+                 },
+        "definition":  {
+                           "english":  "Password is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Jecha iccitii jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የይለፍ ቃል የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Password when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Jecha iccitii yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ የይለፍ ቃል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-p-078",
+        "letter":  "P",
+        "category":  "Hardware",
+        "term":  {
+                     "english":  "Pixel",
+                     "oromo":  "Pixelii",
+                     "amharic":  "ፒክሴል"
+                 },
+        "definition":  {
+                           "english":  "Pixel is a hardware concept that helps explain an important part of modern technology.",
+                           "oromo":  "Pixelii jecha Hardware kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ፒክሴል የHardware ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Pixel when building a school Hardware project.",
+                        "oromo":  "Barataa Pixelii yeroo pirojektii Hardware mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Hardware ፕሮጀክት ሲሰራ ፒክሴል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-p-079",
+        "letter":  "P",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Protocol",
+                     "oromo":  "Seera walitti",
+                     "amharic":  "ፕሮቶኮል"
+                 },
+        "definition":  {
+                           "english":  "Protocol is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Seera walitti jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ፕሮቶኮል የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Protocol when building a school Networking project.",
+                        "oromo":  "Barataa Seera walitti yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ፕሮቶኮል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-p-080",
+        "letter":  "P",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Python",
+                     "oromo":  "Python",
+                     "amharic":  "ፓይተን"
+                 },
+        "definition":  {
+                           "english":  "Python is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Python jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ፓይተን የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Python when building a school Programming project.",
+                        "oromo":  "Barataa Python yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ፓይተን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-q-083",
+        "letter":  "Q",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "QoS",
+                     "oromo":  "QoS",
+                     "amharic":  "የአገልግሎት ጥራት"
+                 },
+        "definition":  {
+                           "english":  "QoS is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "QoS jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የአገልግሎት ጥራት የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use QoS when building a school Networking project.",
+                        "oromo":  "Barataa QoS yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ የአገልግሎት ጥራት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-q-084",
+        "letter":  "Q",
+        "category":  "Data",
+        "term":  {
+                     "english":  "QR Code",
+                     "oromo":  "Koodii QR",
+                     "amharic":  "የQR ኮድ"
+                 },
+        "definition":  {
+                           "english":  "QR Code is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Koodii QR jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የQR ኮድ የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use QR Code when building a school Data project.",
+                        "oromo":  "Barataa Koodii QR yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ የQR ኮድ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-q-085",
+        "letter":  "Q",
+        "category":  "AI",
+        "term":  {
+                     "english":  "Quantum Computing",
+                     "oromo":  "Kompiitaraa kwantamii",
+                     "amharic":  "ኩዋንተም ኮምፒዩተር"
+                 },
+        "definition":  {
+                           "english":  "Quantum Computing is a ai concept that helps explain an important part of modern technology.",
+                           "oromo":  "Kompiitaraa kwantamii jecha AI kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኩዋንተም ኮምፒዩተር የAI ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Quantum Computing when building a school AI project.",
+                        "oromo":  "Barataa Kompiitaraa kwantamii yeroo pirojektii AI mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት AI ፕሮጀክት ሲሰራ ኩዋንተም ኮምፒዩተር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-q-081",
+        "letter":  "Q",
+        "category":  "Data",
+        "term":  {
+                     "english":  "Query",
+                     "oromo":  "Gaaffii",
+                     "amharic":  "መጠይቅ"
+                 },
+        "definition":  {
+                           "english":  "Query is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Gaaffii jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "መጠይቅ የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Query when building a school Data project.",
+                        "oromo":  "Barataa Gaaffii yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ መጠይቅ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-q-082",
+        "letter":  "Q",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Queue",
+                     "oromo":  "Tarree eeguu",
+                     "amharic":  "ወረፋ"
+                 },
+        "definition":  {
+                           "english":  "Queue is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Tarree eeguu jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ወረፋ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Queue when building a school Programming project.",
+                        "oromo":  "Barataa Tarree eeguu yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ወረፋ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-r-086",
+        "letter":  "R",
+        "category":  "Hardware",
+        "term":  {
+                     "english":  "RAM",
+                     "oromo":  "RAM",
+                     "amharic":  "ራም"
+                 },
+        "definition":  {
+                           "english":  "RAM is a hardware concept that helps explain an important part of modern technology.",
+                           "oromo":  "RAM jecha Hardware kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ራም የHardware ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use RAM when building a school Hardware project.",
+                        "oromo":  "Barataa RAM yeroo pirojektii Hardware mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Hardware ፕሮጀክት ሲሰራ ራም ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-r-090",
+        "letter":  "R",
+        "category":  "AI",
+        "term":  {
+                     "english":  "Regression",
+                     "oromo":  "Deebii dogoggora",
+                     "amharic":  "ሪግሬሽን"
+                 },
+        "definition":  {
+                           "english":  "Regression is a ai concept that helps explain an important part of modern technology.",
+                           "oromo":  "Deebii dogoggora jecha AI kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሪግሬሽን የAI ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Regression when building a school AI project.",
+                        "oromo":  "Barataa Deebii dogoggora yeroo pirojektii AI mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት AI ፕሮጀክት ሲሰራ ሪግሬሽን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-r-089",
+        "letter":  "R",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Repository",
+                     "oromo":  "Kuusa garagaraa",
+                     "amharic":  "ሪፖዚቶሪ"
+                 },
+        "definition":  {
+                           "english":  "Repository is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Kuusa garagaraa jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሪፖዚቶሪ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Repository when building a school Programming project.",
+                        "oromo":  "Barataa Kuusa garagaraa yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ሪፖዚቶሪ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-r-087",
+        "letter":  "R",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Router",
+                     "oromo":  "Raawutarii",
+                     "amharic":  "ራውተር"
+                 },
+        "definition":  {
+                           "english":  "Router is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Raawutarii jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ራውተር የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Router when building a school Networking project.",
+                        "oromo":  "Barataa Raawutarii yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ራውተር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-r-088",
+        "letter":  "R",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Runtime",
+                     "oromo":  "Yeroo hojii",
+                     "amharic":  "ሩንታይም"
+                 },
+        "definition":  {
+                           "english":  "Runtime is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Yeroo hojii jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሩንታይም የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Runtime when building a school Programming project.",
+                        "oromo":  "Barataa Yeroo hojii yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ሩንታይም ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-s-091",
+        "letter":  "S",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Server",
+                     "oromo":  "Sarvarii",
+                     "amharic":  "ሰርቨር"
+                 },
+        "definition":  {
+                           "english":  "Server is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Sarvarii jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሰርቨር የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Server when building a school Networking project.",
+                        "oromo":  "Barataa Sarvarii yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ሰርቨር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-s-092",
+        "letter":  "S",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Software",
+                     "oromo":  "Sagantaa kompiitaraa",
+                     "amharic":  "ሶፍትዌር"
+                 },
+        "definition":  {
+                           "english":  "Software is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Sagantaa kompiitaraa jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሶፍትዌር የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Software when building a school Programming project.",
+                        "oromo":  "Barataa Sagantaa kompiitaraa yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ሶፍትዌር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-s-093",
+        "letter":  "S",
+        "category":  "Data",
+        "term":  {
+                     "english":  "SQL",
+                     "oromo":  "SQL",
+                     "amharic":  "ኤስኩኤል"
+                 },
+        "definition":  {
+                           "english":  "SQL is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "SQL jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኤስኩኤል የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use SQL when building a school Data project.",
+                        "oromo":  "Barataa SQL yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ኤስኩኤል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-s-094",
+        "letter":  "S",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "SSL",
+                     "oromo":  "SSL",
+                     "amharic":  "ኤስኤስኤል"
+                 },
+        "definition":  {
+                           "english":  "SSL is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "SSL jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኤስኤስኤል የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use SSL when building a school Cybersecurity project.",
+                        "oromo":  "Barataa SSL yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ኤስኤስኤል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-s-095",
+        "letter":  "S",
+        "category":  "Data",
+        "term":  {
+                     "english":  "Storage",
+                     "oromo":  "Kuusaa",
+                     "amharic":  "ማከማቻ"
+                 },
+        "definition":  {
+                           "english":  "Storage is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Kuusaa jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ማከማቻ የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Storage when building a school Data project.",
+                        "oromo":  "Barataa Kuusaa yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ማከማቻ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-t-096",
+        "letter":  "T",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "TCP",
+                     "oromo":  "TCP",
+                     "amharic":  "ቲሲፒ"
+                 },
+        "definition":  {
+                           "english":  "TCP is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "TCP jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ቲሲፒ የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use TCP when building a school Networking project.",
+                        "oromo":  "Barataa TCP yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ቲሲፒ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-t-097",
+        "letter":  "T",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Token",
+                     "oromo":  "Mallattoo",
+                     "amharic":  "ቶከን"
+                 },
+        "definition":  {
+                           "english":  "Token is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Mallattoo jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ቶከን የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Token when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Mallattoo yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ቶከን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-t-098",
+        "letter":  "T",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Transfer",
+                     "oromo":  "Dabarsuu",
+                     "amharic":  "ማስተላለፍ"
+                 },
+        "definition":  {
+                           "english":  "Transfer is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Dabarsuu jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ማስተላለፍ የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Transfer when building a school Networking project.",
+                        "oromo":  "Barataa Dabarsuu yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ማስተላለፍ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-t-099",
+        "letter":  "T",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Tuple",
+                     "oromo":  "Tuupilii",
+                     "amharic":  "ቱፕል"
+                 },
+        "definition":  {
+                           "english":  "Tuple is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Tuupilii jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ቱፕል የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Tuple when building a school Programming project.",
+                        "oromo":  "Barataa Tuupilii yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ቱፕል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-t-100",
+        "letter":  "T",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "TypeScript",
+                     "oromo":  "TypeScript",
+                     "amharic":  "ታይፕስክሪፕት"
+                 },
+        "definition":  {
+                           "english":  "TypeScript is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "TypeScript jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ታይፕስክሪፕት የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use TypeScript when building a school Programming project.",
+                        "oromo":  "Barataa TypeScript yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ታይፕስክሪፕት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-u-105",
+        "letter":  "U",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Upload",
+                     "oromo":  "Ol fe\u0027uu",
+                     "amharic":  "ሰቀላ"
+                 },
+        "definition":  {
+                           "english":  "Upload is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Ol fe\u0027uu jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ሰቀላ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Upload when building a school Web Development project.",
+                        "oromo":  "Barataa Ol fe\u0027uu yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ሰቀላ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-u-101",
+        "letter":  "U",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "URL",
+                     "oromo":  "URL",
+                     "amharic":  "ዩአርኤል"
+                 },
+        "definition":  {
+                           "english":  "URL is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "URL jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዩአርኤል የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use URL when building a school Web Development project.",
+                        "oromo":  "Barataa URL yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ዩአርኤል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-u-102",
+        "letter":  "U",
+        "category":  "Hardware",
+        "term":  {
+                     "english":  "USB",
+                     "oromo":  "USB",
+                     "amharic":  "ዩኤስቢ"
+                 },
+        "definition":  {
+                           "english":  "USB is a hardware concept that helps explain an important part of modern technology.",
+                           "oromo":  "USB jecha Hardware kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዩኤስቢ የHardware ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use USB when building a school Hardware project.",
+                        "oromo":  "Barataa USB yeroo pirojektii Hardware mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Hardware ፕሮጀክት ሲሰራ ዩኤስቢ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-u-103",
+        "letter":  "U",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "User Interface",
+                     "oromo":  "Fuula fayyadamaa",
+                     "amharic":  "የተጠቃሚ በይነገጽ"
+                 },
+        "definition":  {
+                           "english":  "User Interface is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Fuula fayyadamaa jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የተጠቃሚ በይነገጽ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use User Interface when building a school Web Development project.",
+                        "oromo":  "Barataa Fuula fayyadamaa yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ የተጠቃሚ በይነገጽ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-u-104",
+        "letter":  "U",
+        "category":  "Operating Systems",
+        "term":  {
+                     "english":  "Utility",
+                     "oromo":  "Faayidaa",
+                     "amharic":  "መገልገያ"
+                 },
+        "definition":  {
+                           "english":  "Utility is a operating systems concept that helps explain an important part of modern technology.",
+                           "oromo":  "Faayidaa jecha Operating Systems kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "መገልገያ የOperating Systems ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Utility when building a school Operating Systems project.",
+                        "oromo":  "Barataa Faayidaa yeroo pirojektii Operating Systems mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Operating Systems ፕሮጀክት ሲሰራ መገልገያ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-v-106",
+        "letter":  "V",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Variable",
+                     "oromo":  "Jijjiiramaa",
+                     "amharic":  "ተለዋዋጭ"
+                 },
+        "definition":  {
+                           "english":  "Variable is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Jijjiiramaa jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ተለዋዋጭ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Variable when building a school Programming project.",
+                        "oromo":  "Barataa Jijjiiramaa yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ተለዋዋጭ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-v-109",
+        "letter":  "V",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Version Control",
+                     "oromo":  "To\u0027annaa vershinii",
+                     "amharic":  "የስሪት ቁጥጥር"
+                 },
+        "definition":  {
+                           "english":  "Version Control is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "To\u0027annaa vershinii jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የስሪት ቁጥጥር የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Version Control when building a school Programming project.",
+                        "oromo":  "Barataa To\u0027annaa vershinii yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ የስሪት ቁጥጥር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-v-107",
+        "letter":  "V",
+        "category":  "Cloud Computing",
+        "term":  {
+                     "english":  "Virtual Machine",
+                     "oromo":  "Maashinii fakkeessaa",
+                     "amharic":  "ምናባዊ ማሽን"
+                 },
+        "definition":  {
+                           "english":  "Virtual Machine is a cloud computing concept that helps explain an important part of modern technology.",
+                           "oromo":  "Maashinii fakkeessaa jecha Cloud Computing kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ምናባዊ ማሽን የCloud Computing ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Virtual Machine when building a school Cloud Computing project.",
+                        "oromo":  "Barataa Maashinii fakkeessaa yeroo pirojektii Cloud Computing mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cloud Computing ፕሮጀክት ሲሰራ ምናባዊ ማሽን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-v-108",
+        "letter":  "V",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Virus",
+                     "oromo":  "Vaayirasii",
+                     "amharic":  "ቫይረስ"
+                 },
+        "definition":  {
+                           "english":  "Virus is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Vaayirasii jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ቫይረስ የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Virus when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Vaayirasii yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ቫይረስ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-v-110",
+        "letter":  "V",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "VPN",
+                     "oromo":  "VPN",
+                     "amharic":  "ቪፒኤን"
+                 },
+        "definition":  {
+                           "english":  "VPN is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "VPN jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ቪፒኤን የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use VPN when building a school Cybersecurity project.",
+                        "oromo":  "Barataa VPN yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ቪፒኤን ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-w-111",
+        "letter":  "W",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Web",
+                     "oromo":  "Weebii",
+                     "amharic":  "ዌብ"
+                 },
+        "definition":  {
+                           "english":  "Web is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Weebii jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዌብ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Web when building a school Web Development project.",
+                        "oromo":  "Barataa Weebii yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ዌብ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-w-114",
+        "letter":  "W",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Webhook",
+                     "oromo":  "Hooksii weebii",
+                     "amharic":  "ዌብሁክ"
+                 },
+        "definition":  {
+                           "english":  "Webhook is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Hooksii weebii jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዌብሁክ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Webhook when building a school Web Development project.",
+                        "oromo":  "Barataa Hooksii weebii yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ዌብሁክ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-w-112",
+        "letter":  "W",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Website",
+                     "oromo":  "Marsariitii",
+                     "amharic":  "ድህረ ገጽ"
+                 },
+        "definition":  {
+                           "english":  "Website is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Marsariitii jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ድህረ ገጽ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Website when building a school Web Development project.",
+                        "oromo":  "Barataa Marsariitii yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ድህረ ገጽ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-w-113",
+        "letter":  "W",
+        "category":  "Networking",
+        "term":  {
+                     "english":  "Wi-Fi",
+                     "oromo":  "Wi-Fi",
+                     "amharic":  "ዋይ-ፋይ"
+                 },
+        "definition":  {
+                           "english":  "Wi-Fi is a networking concept that helps explain an important part of modern technology.",
+                           "oromo":  "Wi-Fi jecha Networking kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዋይ-ፋይ የNetworking ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Wi-Fi when building a school Networking project.",
+                        "oromo":  "Barataa Wi-Fi yeroo pirojektii Networking mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Networking ፕሮጀክት ሲሰራ ዋይ-ፋይ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-w-115",
+        "letter":  "W",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Workflow",
+                     "oromo":  "Adeemsa hojii",
+                     "amharic":  "የስራ ሂደት"
+                 },
+        "definition":  {
+                           "english":  "Workflow is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Adeemsa hojii jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የስራ ሂደት የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Workflow when building a school Programming project.",
+                        "oromo":  "Barataa Adeemsa hojii yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ የስራ ሂደት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-x-120",
+        "letter":  "X",
+        "category":  "Operating Systems",
+        "term":  {
+                     "english":  "X Window System",
+                     "oromo":  "Sirna fuula X",
+                     "amharic":  "የኤክስ ዊንዶው ሲስተም"
+                 },
+        "definition":  {
+                           "english":  "X Window System is a operating systems concept that helps explain an important part of modern technology.",
+                           "oromo":  "Sirna fuula X jecha Operating Systems kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የኤክስ ዊንዶው ሲስተም የOperating Systems ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use X Window System when building a school Operating Systems project.",
+                        "oromo":  "Barataa Sirna fuula X yeroo pirojektii Operating Systems mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Operating Systems ፕሮጀክት ሲሰራ የኤክስ ዊንዶው ሲስተም ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-x-119",
+        "letter":  "X",
+        "category":  "Hardware",
+        "term":  {
+                     "english":  "X86",
+                     "oromo":  "X86",
+                     "amharic":  "ኤክስ86"
+                 },
+        "definition":  {
+                           "english":  "X86 is a hardware concept that helps explain an important part of modern technology.",
+                           "oromo":  "X86 jecha Hardware kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኤክስ86 የHardware ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use X86 when building a school Hardware project.",
+                        "oromo":  "Barataa X86 yeroo pirojektii Hardware mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Hardware ፕሮጀክት ሲሰራ ኤክስ86 ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-x-116",
+        "letter":  "X",
+        "category":  "Data",
+        "term":  {
+                     "english":  "XML",
+                     "oromo":  "XML",
+                     "amharic":  "ኤክስኤምኤል"
+                 },
+        "definition":  {
+                           "english":  "XML is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "XML jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኤክስኤምኤል የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use XML when building a school Data project.",
+                        "oromo":  "Barataa XML yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ኤክስኤምኤል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-x-117",
+        "letter":  "X",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "XOR",
+                     "oromo":  "XOR",
+                     "amharic":  "ኤክስኦአር"
+                 },
+        "definition":  {
+                           "english":  "XOR is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "XOR jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኤክስኦአር የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use XOR when building a school Programming project.",
+                        "oromo":  "Barataa XOR yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ ኤክስኦአር ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-x-118",
+        "letter":  "X",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "XSS",
+                     "oromo":  "XSS",
+                     "amharic":  "ኤክስኤስኤስ"
+                 },
+        "definition":  {
+                           "english":  "XSS is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "XSS jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ኤክስኤስኤስ የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use XSS when building a school Cybersecurity project.",
+                        "oromo":  "Barataa XSS yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ኤክስኤስኤስ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-y-121",
+        "letter":  "Y",
+        "category":  "Data",
+        "term":  {
+                     "english":  "YAML",
+                     "oromo":  "YAML",
+                     "amharic":  "ያምል"
+                 },
+        "definition":  {
+                           "english":  "YAML is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "YAML jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ያምል የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use YAML when building a school Data project.",
+                        "oromo":  "Barataa YAML yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ያምል ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-y-125",
+        "letter":  "Y",
+        "category":  "Data",
+        "term":  {
+                     "english":  "YAML Anchor",
+                     "oromo":  "Ankaara YAML",
+                     "amharic":  "የያምል መልህቅ"
+                 },
+        "definition":  {
+                           "english":  "YAML Anchor is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Ankaara YAML jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የያምል መልህቅ የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use YAML Anchor when building a school Data project.",
+                        "oromo":  "Barataa Ankaara YAML yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ የያምል መልህቅ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-y-122",
+        "letter":  "Y",
+        "category":  "Programming",
+        "term":  {
+                     "english":  "Yield",
+                     "oromo":  "Bu\u0027aa",
+                     "amharic":  "የይልድ"
+                 },
+        "definition":  {
+                           "english":  "Yield is a programming concept that helps explain an important part of modern technology.",
+                           "oromo":  "Bu\u0027aa jecha Programming kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የይልድ የProgramming ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Yield when building a school Programming project.",
+                        "oromo":  "Barataa Bu\u0027aa yeroo pirojektii Programming mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Programming ፕሮጀክት ሲሰራ የይልድ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-y-124",
+        "letter":  "Y",
+        "category":  "Data",
+        "term":  {
+                     "english":  "Yottabyte",
+                     "oromo":  "Yottabaayitii",
+                     "amharic":  "ዮታባይት"
+                 },
+        "definition":  {
+                           "english":  "Yottabyte is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Yottabaayitii jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዮታባይት የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Yottabyte when building a school Data project.",
+                        "oromo":  "Barataa Yottabaayitii yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ዮታባይት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-y-123",
+        "letter":  "Y",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "YouTube API",
+                     "oromo":  "API YouTube",
+                     "amharic":  "የዩቲዩብ ኤፒአይ"
+                 },
+        "definition":  {
+                           "english":  "YouTube API is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "API YouTube jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "የዩቲዩብ ኤፒአይ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use YouTube API when building a school Web Development project.",
+                        "oromo":  "Barataa API YouTube yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ የዩቲዩብ ኤፒአይ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-z-126",
+        "letter":  "Z",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Zero Day",
+                     "oromo":  "Guyyaa duwwaa",
+                     "amharic":  "ዜሮ ዴይ"
+                 },
+        "definition":  {
+                           "english":  "Zero Day is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Guyyaa duwwaa jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዜሮ ዴይ የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Zero Day when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Guyyaa duwwaa yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ዜሮ ዴይ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-z-129",
+        "letter":  "Z",
+        "category":  "Data",
+        "term":  {
+                     "english":  "Zettabyte",
+                     "oromo":  "Zettabaayitii",
+                     "amharic":  "ዜታባይት"
+                 },
+        "definition":  {
+                           "english":  "Zettabyte is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "Zettabaayitii jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዜታባይት የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Zettabyte when building a school Data project.",
+                        "oromo":  "Barataa Zettabaayitii yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ዜታባይት ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-z-130",
+        "letter":  "Z",
+        "category":  "Web Development",
+        "term":  {
+                     "english":  "Z-Index",
+                     "oromo":  "Z-Indeksii",
+                     "amharic":  "ዚ-ኢንዴክስ"
+                 },
+        "definition":  {
+                           "english":  "Z-Index is a web development concept that helps explain an important part of modern technology.",
+                           "oromo":  "Z-Indeksii jecha Web Development kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዚ-ኢንዴክስ የWeb Development ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Z-Index when building a school Web Development project.",
+                        "oromo":  "Barataa Z-Indeksii yeroo pirojektii Web Development mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Web Development ፕሮጀክት ሲሰራ ዚ-ኢንዴክስ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-z-127",
+        "letter":  "Z",
+        "category":  "Data",
+        "term":  {
+                     "english":  "ZIP",
+                     "oromo":  "ZIP",
+                     "amharic":  "ዚፕ"
+                 },
+        "definition":  {
+                           "english":  "ZIP is a data concept that helps explain an important part of modern technology.",
+                           "oromo":  "ZIP jecha Data kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዚፕ የData ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use ZIP when building a school Data project.",
+                        "oromo":  "Barataa ZIP yeroo pirojektii Data mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Data ፕሮጀክት ሲሰራ ዚፕ ሊጠቀምበት ይችላል።"
+                    }
+    },
+    {
+        "id":  "tt-z-128",
+        "letter":  "Z",
+        "category":  "Cybersecurity",
+        "term":  {
+                     "english":  "Zombie",
+                     "oromo":  "Zombi",
+                     "amharic":  "ዞምቢ"
+                 },
+        "definition":  {
+                           "english":  "Zombie is a cybersecurity concept that helps explain an important part of modern technology.",
+                           "oromo":  "Zombi jecha Cybersecurity kan hojii teknooloojii hubachuuf gargaaru dha.",
+                           "amharic":  "ዞምቢ የCybersecurity ዘርፍ ውስጥ የሚያገለግል መሠረታዊ የቴክኖሎጂ ቃል ነው።"
+                       },
+        "example":  {
+                        "english":  "A student may use Zombie when building a school Cybersecurity project.",
+                        "oromo":  "Barataa Zombi yeroo pirojektii Cybersecurity mana barumsaa hojjetu fayyadamuu danda\u0027a.",
+                        "amharic":  "ተማሪ የትምህርት ቤት Cybersecurity ፕሮጀክት ሲሰራ ዞምቢ ሊጠቀምበት ይችላል።"
+                    }
+    }
+]
